@@ -137,6 +137,21 @@ Features:
 
 ---
 
+### LaunchReel
+
+**LaunchReel** is a zero-install, browser-native 3D screen recorder and product demo studio powered by WebCodecs and Canvas 2D.
+
+Website: https://suyuelab.com/launchreel/?ref=awesome_screen_recorders
+
+Features:
+
+- 100% local in-browser recording and H.264/AAC MP4 export (zero server upload)
+- 3D perspective camera presets (Hero Tilt, Isometric, Orbit 3D)
+- Focus Zoom keyframes, Click Spotlights, and 0.5x–4x Speed Ramp
+- Unlimited free 720p30 exports with no sign-up or extension
+
+---
+
 ## Contributing
 
 Contributions are welcome.
